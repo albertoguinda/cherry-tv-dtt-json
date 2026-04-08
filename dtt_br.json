@@ -1,0 +1,150 @@
+{
+  "countryCode": "BR",
+  "channels": [
+    {
+      "name": "TV Brasil",
+      "url": "https://agenciabrasil-live.akamaized.net/hls/live/2022296/tvbrasil/master.m3u8",
+      "group": "BR| Públicos",
+      "logo": "",
+      "tvgId": "TVBrasil.br",
+      "tvgName": "TV Brasil",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "TV Cultura",
+      "url": "https://tvcultura.com.br/live/tvcultura.m3u8",
+      "group": "BR| Públicos",
+      "logo": "",
+      "tvgId": "TVCultura.br",
+      "tvgName": "TV Cultura",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "TV Câmara",
+      "url": "https://cdnlive.shooowit.net/tvcamaralive/smil:tvcamara.smil/playlist.m3u8",
+      "group": "BR| Públicos",
+      "logo": "",
+      "tvgId": "TVCamara.br",
+      "tvgName": "TV Câmara",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "TV Senado",
+      "url": "https://cdn.tv.senado.leg.br/live/smil:live.smil/playlist.m3u8",
+      "group": "BR| Públicos",
+      "logo": "",
+      "tvgId": "TVSenado.br",
+      "tvgName": "TV Senado",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "TV Justiça",
+      "url": "https://www.tvjustica.jus.br/live/tvjustica.m3u8",
+      "group": "BR| Públicos",
+      "logo": "",
+      "tvgId": "TVJustica.br",
+      "tvgName": "TV Justiça",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Canal Gov (NBR)",
+      "url": "https://agenciabrasil-live.akamaized.net/hls/live/2022297/canalgoverno/master.m3u8",
+      "group": "BR| Públicos",
+      "logo": "",
+      "tvgId": "CanalGov.br",
+      "tvgName": "Canal Gov (NBR)",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "TV Escola",
+      "url": "https://live.example.com/br/tvescola/master.m3u8",
+      "group": "BR| Educativos",
+      "logo": "",
+      "tvgId": "TVEscola.br",
+      "tvgName": "TV Escola",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Canal Futura",
+      "url": "https://live.example.com/br/canalfutura/master.m3u8",
+      "group": "BR| Educativos",
+      "logo": "",
+      "tvgId": "CanalFutura.br",
+      "tvgName": "Canal Futura",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Record News",
+      "url": "https://stream-live.rfrec.com/recordnews/smil:live.smil/playlist.m3u8",
+      "group": "BR| Noticias",
+      "logo": "",
+      "tvgId": "RecordNews.br",
+      "tvgName": "Record News",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Band News",
+      "url": "https://live.example.com/br/bandnews/master.m3u8",
+      "group": "BR| Noticias",
+      "logo": "",
+      "tvgId": "BandNews.br",
+      "tvgName": "Band News",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "TV Aparecida",
+      "url": "https://cdn.jmvstream.com/w/LVW-8686/LVW8686_wCuHHmSFN4_live.sdp/playlist.m3u8",
+      "group": "BR| Religiosos",
+      "logo": "",
+      "tvgId": "TVAparecida.br",
+      "tvgName": "TV Aparecida",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Rede Vida",
+      "url": "https://live.example.com/br/redevida/master.m3u8",
+      "group": "BR| Religiosos",
+      "logo": "",
+      "tvgId": "RedeVida.br",
+      "tvgName": "Rede Vida",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Canção Nova",
+      "url": "https://live.example.com/br/cancaonova/master.m3u8",
+      "group": "BR| Religiosos",
+      "logo": "",
+      "tvgId": "CancaoNova.br",
+      "tvgName": "Canção Nova",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    }
+  ],
+  "epgUrl": "",
+  "exportedAt": "2026-03-29T18:04:34.094Z"
+}

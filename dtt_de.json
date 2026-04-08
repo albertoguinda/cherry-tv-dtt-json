@@ -1,0 +1,227 @@
+{
+  "countryCode": "DE",
+  "channels": [
+    {
+      "name": "Das Erste",
+      "url": "https://mcdn.daserste.de/daserste/de/master.m3u8",
+      "group": "DE| Öffentlich-Rechtlich",
+      "logo": "",
+      "tvgId": "DasErste.de",
+      "tvgName": "Das Erste",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "ZDF",
+      "url": "https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8",
+      "group": "DE| Öffentlich-Rechtlich",
+      "logo": "",
+      "tvgId": "ZDF.de",
+      "tvgName": "ZDF",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "3sat",
+      "url": "https://zdf-hls-18.akamaized.net/hls/live/2016501/de/veryhigh/master.m3u8",
+      "group": "DE| Öffentlich-Rechtlich",
+      "logo": "",
+      "tvgId": "3sat.de",
+      "tvgName": "3sat",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Arte DE",
+      "url": "https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/master.m3u8",
+      "group": "DE| Öffentlich-Rechtlich",
+      "logo": "",
+      "tvgId": "ARTEDeutsch.de",
+      "tvgName": "Arte DE",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Phoenix",
+      "url": "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8",
+      "group": "DE| Öffentlich-Rechtlich",
+      "logo": "",
+      "tvgId": "Phoenix.de",
+      "tvgName": "Phoenix",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "ZDFneo",
+      "url": "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8",
+      "group": "DE| Öffentlich-Rechtlich",
+      "logo": "",
+      "tvgId": "ZDFneo.de",
+      "tvgName": "ZDFneo",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "ZDFinfo",
+      "url": "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8",
+      "group": "DE| Öffentlich-Rechtlich",
+      "logo": "",
+      "tvgId": "ZDFinfo.de",
+      "tvgName": "ZDFinfo",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "ONE",
+      "url": "https://mcdn.one.ard.de/ardone/hls/master.m3u8",
+      "group": "DE| Öffentlich-Rechtlich",
+      "logo": "",
+      "tvgId": "ONE.de",
+      "tvgName": "ONE",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "tagesschau24",
+      "url": "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8",
+      "group": "DE| Öffentlich-Rechtlich",
+      "logo": "",
+      "tvgId": "tagesschau24.de",
+      "tvgName": "tagesschau24",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "tagesschau24",
+      "url": "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8",
+      "group": "DE| Nachrichten",
+      "logo": "",
+      "tvgId": "tagesschau24.de",
+      "tvgName": "tagesschau24",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "ZDF heute",
+      "url": "https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8",
+      "group": "DE| Nachrichten",
+      "logo": "",
+      "tvgId": "ZDFheute.de",
+      "tvgName": "ZDF heute",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Deutsche Welle",
+      "url": "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream01/streamPlaylist.m3u8",
+      "group": "DE| Nachrichten",
+      "logo": "",
+      "tvgId": "DeutscheWelle.de",
+      "tvgName": "Deutsche Welle",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "KiKA",
+      "url": "https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8",
+      "group": "DE| Kinder",
+      "logo": "",
+      "tvgId": "KiKA.de",
+      "tvgName": "KiKA",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "WDR",
+      "url": "https://mcdn.wdr.de/wdr/wdrfs/de/master.m3u8",
+      "group": "DE| Regional",
+      "logo": "",
+      "tvgId": "WDR.de",
+      "tvgName": "WDR",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "NDR",
+      "url": "https://mcdn.ndr.de/ndr/ndrfs_nds/de/master.m3u8",
+      "group": "DE| Regional",
+      "logo": "",
+      "tvgId": "NDR.de",
+      "tvgName": "NDR",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "BR",
+      "url": "https://mcdn.br.de/bfs_sued/de/master.m3u8",
+      "group": "DE| Regional",
+      "logo": "",
+      "tvgId": "BR.de",
+      "tvgName": "BR",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "HR",
+      "url": "https://mcdn.hr.de/hr/hrfs/de/master.m3u8",
+      "group": "DE| Regional",
+      "logo": "",
+      "tvgId": "HR.de",
+      "tvgName": "HR",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "SWR",
+      "url": "https://mcdn.swr.de/swr/swrfs/bw/master.m3u8",
+      "group": "DE| Regional",
+      "logo": "",
+      "tvgId": "SWR.de",
+      "tvgName": "SWR",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "MDR",
+      "url": "https://mcdn.mdr.de/mdr/mdrfs/de/master.m3u8",
+      "group": "DE| Regional",
+      "logo": "",
+      "tvgId": "MDR.de",
+      "tvgName": "MDR",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "RBB",
+      "url": "https://mcdn.rbb-online.de/rbb/rbbtv/de/master.m3u8",
+      "group": "DE| Regional",
+      "logo": "",
+      "tvgId": "RBB.de",
+      "tvgName": "RBB",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    }
+  ],
+  "epgUrl": "",
+  "exportedAt": "2026-03-29T18:04:34.096Z"
+}

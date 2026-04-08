@@ -1,0 +1,150 @@
+{
+  "countryCode": "IT",
+  "channels": [
+    {
+      "name": "Rai 1",
+      "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803&output=56",
+      "group": "IT| Generalisti",
+      "logo": "",
+      "tvgId": "Rai1.it",
+      "tvgName": "Rai 1",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Rai 2",
+      "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308718&output=56",
+      "group": "IT| Generalisti",
+      "logo": "",
+      "tvgId": "Rai2.it",
+      "tvgName": "Rai 2",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Rai 3",
+      "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308709&output=56",
+      "group": "IT| Generalisti",
+      "logo": "",
+      "tvgId": "Rai3.it",
+      "tvgName": "Rai 3",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Rai News 24",
+      "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=1&output=56",
+      "group": "IT| Notizie",
+      "logo": "",
+      "tvgId": "RaiNews24.it",
+      "tvgName": "Rai News 24",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Sky TG24",
+      "url": "",
+      "group": "IT| Notizie",
+      "logo": "",
+      "tvgId": "SkyTG24.it",
+      "tvgName": "Sky TG24",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Rai 5",
+      "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=395276&output=56",
+      "group": "IT| Cultura",
+      "logo": "",
+      "tvgId": "Rai5.it",
+      "tvgName": "Rai 5",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Rai Storia",
+      "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746962&output=56",
+      "group": "IT| Cultura",
+      "logo": "",
+      "tvgId": "RaiStoria.it",
+      "tvgName": "Rai Storia",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Rai Sport",
+      "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358880&output=56",
+      "group": "IT| Sport",
+      "logo": "",
+      "tvgId": "RaiSport.it",
+      "tvgName": "Rai Sport",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Rai Gulp",
+      "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746982&output=56",
+      "group": "IT| Ragazzi",
+      "logo": "",
+      "tvgId": "RaiGulp.it",
+      "tvgName": "Rai Gulp",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Rai Yoyo",
+      "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746952&output=56",
+      "group": "IT| Ragazzi",
+      "logo": "",
+      "tvgId": "RaiYoyo.it",
+      "tvgName": "Rai Yoyo",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Rai 4",
+      "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746966&output=56",
+      "group": "IT| Intrattenimento",
+      "logo": "",
+      "tvgId": "Rai4.it",
+      "tvgName": "Rai 4",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Rai Movie",
+      "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747002&output=56",
+      "group": "IT| Intrattenimento",
+      "logo": "",
+      "tvgId": "RaiMovie.it",
+      "tvgName": "Rai Movie",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Rai Premium",
+      "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746992&output=56",
+      "group": "IT| Intrattenimento",
+      "logo": "",
+      "tvgId": "RaiPremium.it",
+      "tvgName": "Rai Premium",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    }
+  ],
+  "epgUrl": "",
+  "exportedAt": "2026-03-29T18:04:34.097Z"
+}

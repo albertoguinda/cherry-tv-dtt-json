@@ -1,0 +1,183 @@
+{
+  "countryCode": "AR",
+  "channels": [
+    {
+      "name": "TV Pública",
+      "url": "https://cntlnk-main.cvattv.com.ar/live/c3eds/TVPublica/SA_Live_dash_enc_2A/TVPublica.m3u8",
+      "group": "AR| Nacionales",
+      "logo": "",
+      "tvgId": "TVPublica.ar",
+      "tvgName": "TV Pública",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Canal 13",
+      "url": "https://live.example.com/ar/canal13/master.m3u8",
+      "group": "AR| Nacionales",
+      "logo": "",
+      "tvgId": "Canal13.ar",
+      "tvgName": "Canal 13",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Telefe",
+      "url": "https://live.example.com/ar/telefe/master.m3u8",
+      "group": "AR| Nacionales",
+      "logo": "",
+      "tvgId": "Telefe.ar",
+      "tvgName": "Telefe",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "América TV",
+      "url": "https://live.example.com/ar/americatv/master.m3u8",
+      "group": "AR| Nacionales",
+      "logo": "",
+      "tvgId": "AmericaTV.ar",
+      "tvgName": "América TV",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Canal 9",
+      "url": "https://live.example.com/ar/canal9/master.m3u8",
+      "group": "AR| Nacionales",
+      "logo": "",
+      "tvgId": "Canal9.ar",
+      "tvgName": "Canal 9",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Net TV",
+      "url": "https://live.example.com/ar/nettv/master.m3u8",
+      "group": "AR| Nacionales",
+      "logo": "",
+      "tvgId": "NetTV.ar",
+      "tvgName": "Net TV",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Canal Encuentro",
+      "url": "https://cdnlive.shooowit.net/encuentrolive/smil:encuentro.smil/playlist.m3u8",
+      "group": "AR| Públicos",
+      "logo": "",
+      "tvgId": "CanalEncuentro.ar",
+      "tvgName": "Canal Encuentro",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Paka Paka",
+      "url": "https://live.example.com/ar/pakapaka/master.m3u8",
+      "group": "AR| Públicos",
+      "logo": "",
+      "tvgId": "PakaPaka.ar",
+      "tvgName": "Paka Paka",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "DeporTV",
+      "url": "https://cdnlive.shooowit.net/deportvlive/smil:deportv.smil/playlist.m3u8",
+      "group": "AR| Públicos",
+      "logo": "",
+      "tvgId": "DeporTV.ar",
+      "tvgName": "DeporTV",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Canal 7 (TV Pública HD)",
+      "url": "https://cntlnk-main.cvattv.com.ar/live/c3eds/TVPublica/SA_Live_dash_enc_2A/TVPublica.m3u8",
+      "group": "AR| Públicos",
+      "logo": "",
+      "tvgId": "Canal7.ar",
+      "tvgName": "Canal 7 (TV Pública HD)",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "C5N",
+      "url": "https://live-01-02-c5n.vodgc.net/c5n/tracks-v1a1/mono.m3u8",
+      "group": "AR| Noticias",
+      "logo": "",
+      "tvgId": "C5N.ar",
+      "tvgName": "C5N",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "TN (Todo Noticias)",
+      "url": "https://live.example.com/ar/tn/master.m3u8",
+      "group": "AR| Noticias",
+      "logo": "",
+      "tvgId": "TN.ar",
+      "tvgName": "TN (Todo Noticias)",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Crónica TV",
+      "url": "https://live.example.com/ar/cronicatv/master.m3u8",
+      "group": "AR| Noticias",
+      "logo": "",
+      "tvgId": "CronicaTV.ar",
+      "tvgName": "Crónica TV",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "IP Noticias",
+      "url": "https://streaming-ip.com/live/iptv.m3u8",
+      "group": "AR| Noticias",
+      "logo": "",
+      "tvgId": "IPNoticias.ar",
+      "tvgName": "IP Noticias",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Canal 26",
+      "url": "https://live.example.com/ar/canal26/master.m3u8",
+      "group": "AR| Noticias",
+      "logo": "",
+      "tvgId": "Canal26.ar",
+      "tvgName": "Canal 26",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Paka Paka",
+      "url": "https://live.example.com/ar/pakapaka/master.m3u8",
+      "group": "AR| Infantil",
+      "logo": "",
+      "tvgId": "PakaPaka.ar",
+      "tvgName": "Paka Paka",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    }
+  ],
+  "epgUrl": "",
+  "exportedAt": "2026-03-29T18:04:34.090Z"
+}

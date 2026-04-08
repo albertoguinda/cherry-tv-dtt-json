@@ -1,0 +1,227 @@
+{
+  "countryCode": "TR",
+  "channels": [
+    {
+      "name": "TRT 1",
+      "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
+      "group": "TR| Ulusal",
+      "logo": "",
+      "tvgId": "TRT1.tr",
+      "tvgName": "TRT 1",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "TRT 2",
+      "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
+      "group": "TR| Ulusal",
+      "logo": "",
+      "tvgId": "TRT2.tr",
+      "tvgName": "TRT 2",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "TRT World",
+      "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
+      "group": "TR| Ulusal",
+      "logo": "",
+      "tvgId": "TRTWorld.tr",
+      "tvgName": "TRT World",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Star TV",
+      "url": "https://live.example.com/tr/startv/master.m3u8",
+      "group": "TR| Ulusal",
+      "logo": "",
+      "tvgId": "StarTV.tr",
+      "tvgName": "Star TV",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Show TV",
+      "url": "https://live.example.com/tr/showtv/master.m3u8",
+      "group": "TR| Ulusal",
+      "logo": "",
+      "tvgId": "ShowTV.tr",
+      "tvgName": "Show TV",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "ATV",
+      "url": "https://live.example.com/tr/atv/master.m3u8",
+      "group": "TR| Ulusal",
+      "logo": "",
+      "tvgId": "ATV.tr",
+      "tvgName": "ATV",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Kanal D",
+      "url": "https://live.example.com/tr/kanald/master.m3u8",
+      "group": "TR| Ulusal",
+      "logo": "",
+      "tvgId": "KanalD.tr",
+      "tvgName": "Kanal D",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "TV8",
+      "url": "https://live.example.com/tr/tv8/master.m3u8",
+      "group": "TR| Ulusal",
+      "logo": "",
+      "tvgId": "TV8.tr",
+      "tvgName": "TV8",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Fox TV",
+      "url": "https://live.example.com/tr/foxtv/master.m3u8",
+      "group": "TR| Ulusal",
+      "logo": "",
+      "tvgId": "FoxTV.tr",
+      "tvgName": "Fox TV",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "TRT Haber",
+      "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
+      "group": "TR| Haber",
+      "logo": "",
+      "tvgId": "TRTHaber.tr",
+      "tvgName": "TRT Haber",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "NTV",
+      "url": "https://live.example.com/tr/ntv/master.m3u8",
+      "group": "TR| Haber",
+      "logo": "",
+      "tvgId": "NTV.tr",
+      "tvgName": "NTV",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "CNN Türk",
+      "url": "https://live.example.com/tr/cnnturk/master.m3u8",
+      "group": "TR| Haber",
+      "logo": "",
+      "tvgId": "CNNTurk.tr",
+      "tvgName": "CNN Türk",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Habertürk TV",
+      "url": "https://live.example.com/tr/haberturk/master.m3u8",
+      "group": "TR| Haber",
+      "logo": "",
+      "tvgId": "HaberturkTV.tr",
+      "tvgName": "Habertürk TV",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "A Haber",
+      "url": "https://live.example.com/tr/ahaber/master.m3u8",
+      "group": "TR| Haber",
+      "logo": "",
+      "tvgId": "AHaber.tr",
+      "tvgName": "A Haber",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "TRT Spor",
+      "url": "https://tv-trtspor1.medya.trt.com.tr/master.m3u8",
+      "group": "TR| Spor",
+      "logo": "",
+      "tvgId": "TRTSpor.tr",
+      "tvgName": "TRT Spor",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "TRT Spor 2",
+      "url": "https://tv-trtsporyildiz.medya.trt.com.tr/master.m3u8",
+      "group": "TR| Spor",
+      "logo": "",
+      "tvgId": "TRTSpor2.tr",
+      "tvgName": "TRT Spor 2",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "A Spor",
+      "url": "https://live.example.com/tr/aspor/master.m3u8",
+      "group": "TR| Spor",
+      "logo": "",
+      "tvgId": "ASpor.tr",
+      "tvgName": "A Spor",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "TRT Çocuk",
+      "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
+      "group": "TR| Çocuk",
+      "logo": "",
+      "tvgId": "TRTCocuk.tr",
+      "tvgName": "TRT Çocuk",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "TRT Belgesel",
+      "url": "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8",
+      "group": "TR| Kültür",
+      "logo": "",
+      "tvgId": "TRTBelgesel.tr",
+      "tvgName": "TRT Belgesel",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "TRT Müzik",
+      "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
+      "group": "TR| Kültür",
+      "logo": "",
+      "tvgId": "TRTMuzik.tr",
+      "tvgName": "TRT Müzik",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    }
+  ],
+  "epgUrl": "",
+  "exportedAt": "2026-03-29T18:04:34.101Z"
+}

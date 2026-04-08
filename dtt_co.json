@@ -1,0 +1,139 @@
+{
+  "countryCode": "CO",
+  "channels": [
+    {
+      "name": "Señal Colombia",
+      "url": "https://streaming.rtvc.gov.co/TV_Senal-Colombia_live/smil:live.smil/playlist.m3u8",
+      "group": "CO| Nacionales",
+      "logo": "",
+      "tvgId": "SenalColombia.co",
+      "tvgName": "Señal Colombia",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Canal Institucional",
+      "url": "https://streaming.rtvc.gov.co/TV_Canal-Institucional_live/smil:live.smil/playlist.m3u8",
+      "group": "CO| Nacionales",
+      "logo": "",
+      "tvgId": "CanalInstitucional.co",
+      "tvgName": "Canal Institucional",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Caracol TV",
+      "url": "https://live.example.com/co/caracoltv/master.m3u8",
+      "group": "CO| Nacionales",
+      "logo": "",
+      "tvgId": "CaracolTV.co",
+      "tvgName": "Caracol TV",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "RCN TV",
+      "url": "https://live.example.com/co/rcntv/master.m3u8",
+      "group": "CO| Nacionales",
+      "logo": "",
+      "tvgId": "RCNTV.co",
+      "tvgName": "RCN TV",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Canal 1",
+      "url": "https://live.example.com/co/canal1/master.m3u8",
+      "group": "CO| Nacionales",
+      "logo": "",
+      "tvgId": "Canal1.co",
+      "tvgName": "Canal 1",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Canal Capital",
+      "url": "https://canalcapital.tv/live/canalcapital.m3u8",
+      "group": "CO| Noticias",
+      "logo": "",
+      "tvgId": "CanalCapital.co",
+      "tvgName": "Canal Capital",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Teleantioquia Noticias",
+      "url": "https://streaming.teleantioquia.co/live/teleantioquia.m3u8",
+      "group": "CO| Noticias",
+      "logo": "",
+      "tvgId": "TeleantioquiaNoticias.co",
+      "tvgName": "Teleantioquia Noticias",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Telepacifico",
+      "url": "https://streaming.telepacifico.com/live/telepacifico.m3u8",
+      "group": "CO| Noticias",
+      "logo": "",
+      "tvgId": "Telepacifico.co",
+      "tvgName": "Telepacifico",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Teleantioquia",
+      "url": "https://streaming.teleantioquia.co/live/teleantioquia.m3u8",
+      "group": "CO| Regional",
+      "logo": "",
+      "tvgId": "Teleantioquia.co",
+      "tvgName": "Teleantioquia",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Telecaribe",
+      "url": "https://streaming.telecaribe.co/live/telecaribe.m3u8",
+      "group": "CO| Regional",
+      "logo": "",
+      "tvgId": "Telecaribe.co",
+      "tvgName": "Telecaribe",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "TRO",
+      "url": "https://live.example.com/co/tro/master.m3u8",
+      "group": "CO| Regional",
+      "logo": "",
+      "tvgId": "TRO.co",
+      "tvgName": "TRO",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Canal Trece",
+      "url": "https://live.example.com/co/canaltrece/master.m3u8",
+      "group": "CO| Regional",
+      "logo": "",
+      "tvgId": "CanalTrece.co",
+      "tvgName": "Canal Trece",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    }
+  ],
+  "epgUrl": "",
+  "exportedAt": "2026-03-29T18:04:34.091Z"
+}

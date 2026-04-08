@@ -1,0 +1,161 @@
+{
+  "countryCode": "MX",
+  "channels": [
+    {
+      "name": "Canal 5",
+      "url": "https://live.example.com/mx/canal5/master.m3u8",
+      "group": "MX| Nacionales",
+      "logo": "https://raw.githubusercontent.com/aztecas-iptv/logos/main/canal5.png",
+      "tvgId": "Canal5.mx",
+      "tvgName": "Canal 5",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Las Estrellas",
+      "url": "https://live.example.com/mx/lasestrellas/master.m3u8",
+      "group": "MX| Nacionales",
+      "logo": "https://raw.githubusercontent.com/aztecas-iptv/logos/main/lasestrellas.png",
+      "tvgId": "LasEstrellas.mx",
+      "tvgName": "Las Estrellas",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Azteca Uno",
+      "url": "https://live.example.com/mx/aztecauno/master.m3u8",
+      "group": "MX| Nacionales",
+      "logo": "https://raw.githubusercontent.com/aztecas-iptv/logos/main/aztecauno.png",
+      "tvgId": "AztecaUno.mx",
+      "tvgName": "Azteca Uno",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Azteca 7",
+      "url": "https://live.example.com/mx/azteca7/master.m3u8",
+      "group": "MX| Nacionales",
+      "logo": "https://raw.githubusercontent.com/aztecas-iptv/logos/main/azteca7.png",
+      "tvgId": "Azteca7.mx",
+      "tvgName": "Azteca 7",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Imagen Television",
+      "url": "https://mdstrm.com/live-stream-playlist/60480040b3322b3148f8e1b9.m3u8",
+      "group": "MX| Nacionales",
+      "logo": "https://raw.githubusercontent.com/aztecas-iptv/logos/main/imagentv.png",
+      "tvgId": "ImagenTV.mx",
+      "tvgName": "Imagen Television",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Canal Once",
+      "url": "https://cinelive-i.akamaihd.net/hls/live/621511/canalonce/canaloncelive.m3u8",
+      "group": "MX| Publicos",
+      "logo": "https://raw.githubusercontent.com/aztecas-iptv/logos/main/canalonce.png",
+      "tvgId": "CanalOnce.mx",
+      "tvgName": "Canal Once",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Canal 22",
+      "url": "https://channel22.akamaized.net/hls/live/2033024/event01/index.m3u8",
+      "group": "MX| Publicos",
+      "logo": "https://raw.githubusercontent.com/aztecas-iptv/logos/main/canal22.png",
+      "tvgId": "Canal22.mx",
+      "tvgName": "Canal 22",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "TV UNAM",
+      "url": "https://tv.unam.mx/live/smil:tvUNAMlive.smil/playlist.m3u8",
+      "group": "MX| Publicos",
+      "logo": "https://raw.githubusercontent.com/aztecas-iptv/logos/main/tvunam.png",
+      "tvgId": "TVUNAM.mx",
+      "tvgName": "TV UNAM",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Canal del Congreso",
+      "url": "https://canaldelparlamento.akamaized.net/hls/live/2037786/event01/index.m3u8",
+      "group": "MX| Publicos",
+      "logo": "https://raw.githubusercontent.com/aztecas-iptv/logos/main/canaldelcongreso.png",
+      "tvgId": "CanalDelCongreso.mx",
+      "tvgName": "Canal del Congreso",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Canal Judicial",
+      "url": "https://cdnlive.shooowit.net/canaljudiciallive/smil:canal.smil/playlist.m3u8",
+      "group": "MX| Publicos",
+      "logo": "https://raw.githubusercontent.com/aztecas-iptv/logos/main/canaljudicial.png",
+      "tvgId": "CanalJudicial.mx",
+      "tvgName": "Canal Judicial",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Milenio TV",
+      "url": "https://mdstrm.com/live-stream-playlist/574463697b9817cf0886fc17.m3u8",
+      "group": "MX| Noticias",
+      "logo": "https://raw.githubusercontent.com/aztecas-iptv/logos/main/mileniotv.png",
+      "tvgId": "MilenioTV.mx",
+      "tvgName": "Milenio TV",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "ADN 40",
+      "url": "https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8",
+      "group": "MX| Noticias",
+      "logo": "https://raw.githubusercontent.com/aztecas-iptv/logos/main/adn40.png",
+      "tvgId": "ADN40.mx",
+      "tvgName": "ADN 40",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Foro TV",
+      "url": "https://live.example.com/mx/forotv/master.m3u8",
+      "group": "MX| Noticias",
+      "logo": "https://raw.githubusercontent.com/aztecas-iptv/logos/main/forotv.png",
+      "tvgId": "ForoTV.mx",
+      "tvgName": "Foro TV",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Canal Once Ninos",
+      "url": "https://live.example.com/mx/onceninos/master.m3u8",
+      "group": "MX| Infantil",
+      "logo": "https://raw.githubusercontent.com/aztecas-iptv/logos/main/onceninos.png",
+      "tvgId": "CanalOnceNinos.mx",
+      "tvgName": "Canal Once Ninos",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    }
+  ],
+  "epgUrl": "",
+  "exportedAt": "2026-03-29T18:04:34.089Z"
+}

@@ -1,0 +1,172 @@
+{
+  "countryCode": "IN",
+  "channels": [
+    {
+      "name": "DD National",
+      "url": "https://live.bfrec1.liveonads.com/ddnational/f84b8ba3b6889ce59ea3c168bbb8e53a.sdp/playlist.m3u8",
+      "group": "IN| National",
+      "logo": "",
+      "tvgId": "DDNational.in",
+      "tvgName": "DD National",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "DD India",
+      "url": "https://live.bfrec1.liveonads.com/ddindia/f84b8ba3b6889ce59ea3c168bbb8e53a.sdp/playlist.m3u8",
+      "group": "IN| National",
+      "logo": "",
+      "tvgId": "DDIndia.in",
+      "tvgName": "DD India",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "DD News",
+      "url": "https://live.bfrec1.liveonads.com/ddnews/f84b8ba3b6889ce59ea3c168bbb8e53a.sdp/playlist.m3u8",
+      "group": "IN| News",
+      "logo": "",
+      "tvgId": "DDNews.in",
+      "tvgName": "DD News",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Sansad TV",
+      "url": "https://live.bfrec1.liveonads.com/sansadtv/f84b8ba3b6889ce59ea3c168bbb8e53a.sdp/playlist.m3u8",
+      "group": "IN| News",
+      "logo": "",
+      "tvgId": "SansadTV.in",
+      "tvgName": "Sansad TV",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "NDTV 24x7",
+      "url": "https://ndtv24x7-live.ndtv.com/nse/ndtv24x7/chunklist.m3u8",
+      "group": "IN| News",
+      "logo": "",
+      "tvgId": "NDTV24x7.in",
+      "tvgName": "NDTV 24x7",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Republic TV",
+      "url": "https://prod-sports-north-gm.jiocinema.com/bpk-tv/Republic_TV_HD_voot_MOB/Fallback/index.m3u8",
+      "group": "IN| News",
+      "logo": "",
+      "tvgId": "RepublicTV.in",
+      "tvgName": "Republic TV",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "India Today",
+      "url": "https://indiatoday-live.akamaized.net/hls/live/2014764/indiatoday/indiatoday.m3u8",
+      "group": "IN| News",
+      "logo": "",
+      "tvgId": "IndiaToday.in",
+      "tvgName": "India Today",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "DD Sports",
+      "url": "https://live.bfrec1.liveonads.com/ddsports/f84b8ba3b6889ce59ea3c168bbb8e53a.sdp/playlist.m3u8",
+      "group": "IN| Sports",
+      "logo": "",
+      "tvgId": "DDSports.in",
+      "tvgName": "DD Sports",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "DD Rajasthan",
+      "url": "https://live.bfrec1.liveonads.com/ddrajasthan/playlist.m3u8",
+      "group": "IN| Regional",
+      "logo": "",
+      "tvgId": "DDRajasthan.in",
+      "tvgName": "DD Rajasthan",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "DD UP",
+      "url": "https://live.bfrec1.liveonads.com/ddup/playlist.m3u8",
+      "group": "IN| Regional",
+      "logo": "",
+      "tvgId": "DDUP.in",
+      "tvgName": "DD UP",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "DD Sahyadri",
+      "url": "https://live.bfrec1.liveonads.com/ddsahyadri/playlist.m3u8",
+      "group": "IN| Regional",
+      "logo": "",
+      "tvgId": "DDSahyadri.in",
+      "tvgName": "DD Sahyadri",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "DD Podhigai",
+      "url": "https://live.bfrec1.liveonads.com/ddpodhigai/playlist.m3u8",
+      "group": "IN| Regional",
+      "logo": "",
+      "tvgId": "DDPodhigai.in",
+      "tvgName": "DD Podhigai",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "DD Saptagiri",
+      "url": "https://live.bfrec1.liveonads.com/ddsaptagiri/playlist.m3u8",
+      "group": "IN| Regional",
+      "logo": "",
+      "tvgId": "DDSaptagiri.in",
+      "tvgName": "DD Saptagiri",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "DD Chandana",
+      "url": "https://live.bfrec1.liveonads.com/ddchandana/playlist.m3u8",
+      "group": "IN| Regional",
+      "logo": "",
+      "tvgId": "DDChandana.in",
+      "tvgName": "DD Chandana",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "DD Kisan",
+      "url": "https://live.bfrec1.liveonads.com/ddkisan/f84b8ba3b6889ce59ea3c168bbb8e53a.sdp/playlist.m3u8",
+      "group": "IN| Kids",
+      "logo": "",
+      "tvgId": "DDKisan.in",
+      "tvgName": "DD Kisan",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    }
+  ],
+  "epgUrl": "",
+  "exportedAt": "2026-03-29T18:04:34.102Z"
+}

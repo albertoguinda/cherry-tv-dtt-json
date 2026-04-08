@@ -1,0 +1,139 @@
+{
+  "countryCode": "FR",
+  "channels": [
+    {
+      "name": "France 2",
+      "url": "https://france2-hls-live.akamaized.net/hls/live/2032498/FR2/master.m3u8",
+      "group": "FR| Généralistes",
+      "logo": "",
+      "tvgId": "France2.fr",
+      "tvgName": "France 2",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "France 3",
+      "url": "https://france3-hls-live.akamaized.net/hls/live/2032499/FR3/master.m3u8",
+      "group": "FR| Généralistes",
+      "logo": "",
+      "tvgId": "France3.fr",
+      "tvgName": "France 3",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "France 5",
+      "url": "https://france5-hls-live.akamaized.net/hls/live/2032500/FR5/master.m3u8",
+      "group": "FR| Généralistes",
+      "logo": "",
+      "tvgId": "France5.fr",
+      "tvgName": "France 5",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "France 4",
+      "url": "https://france4-hls-live.akamaized.net/hls/live/2032501/FR4/master.m3u8",
+      "group": "FR| Généralistes",
+      "logo": "",
+      "tvgId": "France4.fr",
+      "tvgName": "France 4",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "France 24",
+      "url": "https://live-hls-web-fra.akamaized.net/hls/live/2022873/FRA/master.m3u8",
+      "group": "FR| Info",
+      "logo": "",
+      "tvgId": "France24.fr",
+      "tvgName": "France 24",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "France Info",
+      "url": "https://stream-07.dc3.dailymotion.com/dm/3/x1fmlhc/live-sd.m3u8",
+      "group": "FR| Info",
+      "logo": "",
+      "tvgId": "FranceInfo.fr",
+      "tvgName": "France Info",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "LCI",
+      "url": "https://lci-hls-live.akamaized.net/hls/live/2032502/LCI/master.m3u8",
+      "group": "FR| Info",
+      "logo": "",
+      "tvgId": "LCI.fr",
+      "tvgName": "LCI",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "BFM TV",
+      "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8",
+      "group": "FR| Info",
+      "logo": "",
+      "tvgId": "BFMTV.fr",
+      "tvgName": "BFM TV",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "CNews",
+      "url": "https://cnews-hls-live.akamaized.net/hls/live/2032503/CNEWS/master.m3u8",
+      "group": "FR| Info",
+      "logo": "",
+      "tvgId": "CNews.fr",
+      "tvgName": "CNews",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Arte",
+      "url": "https://artesimulcast.akamaized.net/hls/live/2030993/artelive_fr/master.m3u8",
+      "group": "FR| Culture",
+      "logo": "",
+      "tvgId": "ArteFR.fr",
+      "tvgName": "Arte",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "Gulli",
+      "url": "https://gulli-hls-live.akamaized.net/hls/live/2032504/GULLI/master.m3u8",
+      "group": "FR| Jeunesse",
+      "logo": "",
+      "tvgId": "Gulli.fr",
+      "tvgName": "Gulli",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    },
+    {
+      "name": "France Musique",
+      "url": "https://francemusique-hls-live.akamaized.net/hls/live/2032505/FMUSIQUE/master.m3u8",
+      "group": "FR| Musique",
+      "logo": "",
+      "tvgId": "FranceMusique.fr",
+      "tvgName": "France Musique",
+      "catchupSource": "",
+      "catchupDays": 0,
+      "isVod": false
+    }
+  ],
+  "epgUrl": "",
+  "exportedAt": "2026-03-29T18:04:34.095Z"
+}
